@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Mynam Soft Solutions builds practical business software, custom web applications and digital tools that help businesses work smarter.">
+  <meta property="og:title" content="Mynam Soft Solutions — Software built around your business">
+  <meta property="og:description" content="Purpose-built software for billing, travel, retail, service operations and more.">
+  <title>Mynam Soft Solutions | Software built around your business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root{--bg:#07111f;--bg2:#0b1728;--panel:#101f33;--panel2:#13243a;--text:#f4f8ff;--muted:#9aabc1;--line:rgba(174,199,230,.14);--blue:#5b8cff;--cyan:#50d8e8;--green:#5ee0b0;--white:#fff;--radius:22px;--shadow:0 24px 70px rgba(0,0,0,.28)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.container{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9bb9ff;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:1px;background:var(--cyan)}.section{padding:108px 0}.section-head{max-width:700px;margin:0 auto 54px;text-align:center}.section-head h2{font:800 clamp(2rem,4vw,3.25rem)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:14px 0}.section-head p{color:var(--muted);font-size:1.05rem;margin:0}.gradient-text{background:linear-gradient(100deg,#fff 8%,#9bbaff 52%,#54d9e8);-webkit-background-clip:text;background-clip:text;color:transparent}
+    /* Navigation */
+    .nav-wrap{position:fixed;inset:0 0 auto;z-index:50;background:rgba(7,17,31,.78);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.25s}.nav-wrap.scrolled{border-color:var(--line);box-shadow:0 10px 35px rgba(0,0,0,.18)}nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font:800 1.22rem Manrope,sans-serif;letter-spacing:-.04em}.brand-mark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#77a5ff,#3865db 55%,#31c7dc);box-shadow:0 8px 25px #477cf04a;color:white;font:800 1.15rem Manrope}.brand small{display:block;color:#8da3bf;font:600 .58rem "DM Sans";letter-spacing:.18em;text-transform:uppercase;margin-top:-3px}.nav-links{display:flex;align-items:center;gap:32px;color:#b6c4d7;font-size:.91rem}.nav-links a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:13px 21px;font-weight:700;transition:.25s;cursor:pointer}.nav-cta,.btn-primary{color:#07111f;background:linear-gradient(110deg,#8cb1ff,#55dce6);box-shadow:0 10px 30px #4d8bff38}.nav-cta:hover,.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 36px #4d8bff55}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:12px;width:44px;height:44px;font-size:1.35rem}
+    /* Hero */
+    .hero{min-height:780px;padding:160px 0 95px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 76% 34%,rgba(43,105,220,.22),transparent 38%),radial-gradient(ellipse at 18% 80%,rgba(36,186,205,.10),transparent 32%),linear-gradient(180deg,#091525 0%,#07111f 100%)}.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.18;background-image:linear-gradient(rgba(148,177,220,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(148,177,220,.13) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent 85%)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:58px}.hero-copy .eyebrow{margin-bottom:24px}.hero h1{font:800 clamp(2.8rem,5.7vw,5.15rem)/1.04 Manrope,sans-serif;letter-spacing:-.065em;margin:0 0 24px;max-width:680px}.hero-copy>p{font-size:1.12rem;color:#a9bad0;max-width:570px;margin:0 0 32px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(177,201,233,.25);color:#e8f0fc;background:rgba(255,255,255,.035)}.btn-outline:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}.hero-proof{display:flex;align-items:center;gap:16px;margin-top:43px;color:#9aabc1;font-size:.85rem}.proof-avatars{display:flex}.proof-avatars span{width:30px;height:30px;margin-left:-7px;border:2px solid var(--bg);border-radius:50%;display:grid;place-items:center;background:#233d60;color:#dceaff;font-size:.66rem}.proof-avatars span:first-child{margin:0;background:#285a85}.proof-avatars span:nth-child(2){background:#346a71}.proof-avatars span:nth-child(3){background:#65518a}.hero-visual{position:relative;min-height:480px;display:grid;place-items:center}.orb{position:absolute;width:410px;height:410px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(83,154,255,.28),rgba(43,102,203,.08) 48%,transparent 70%);filter:blur(4px)}.dashboard{position:relative;width:min(100%,510px);padding:18px;border:1px solid rgba(166,198,239,.2);border-radius:25px;background:linear-gradient(145deg,rgba(24,44,70,.94),rgba(9,22,39,.94));box-shadow:0 35px 100px rgba(0,0,0,.45),0 0 70px rgba(66,131,255,.13);transform:perspective(1000px) rotateY(-8deg) rotateX(3deg)}.dash-top{display:flex;justify-content:space-between;align-items:center;padding:3px 4px 17px;border-bottom:1px solid var(--line);color:#dce9fa;font-size:.8rem}.dash-dots{display:flex;gap:5px}.dash-dots i{width:7px;height:7px;border-radius:50%;background:#55708e}.dash-label{color:#8198b6;font-size:.7rem}.dash-main{display:grid;grid-template-columns:1.2fr .8fr;gap:12px;padding-top:16px}.dash-card{background:rgba(255,255,255,.045);border:1px solid rgba(177,201,233,.1);border-radius:15px;padding:16px}.dash-card strong{display:block;font:700 1.55rem Manrope;margin:7px 0}.dash-card small{color:#9aabc1;font-size:.7rem}.trend{color:#62dfb1;font-size:.72rem}.chart{height:120px;display:flex;align-items:end;gap:9px;padding-top:20px}.chart span{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,#6fa4ff,#3d6ed1);opacity:.9}.chart span:nth-child(1){height:34%}.chart span:nth-child(2){height:49%}.chart span:nth-child(3){height:43%}.chart span:nth-child(4){height:65%}.chart span:nth-child(5){height:55%}.chart span:nth-child(6){height:82%}.chart span:nth-child(7){height:100%;background:linear-gradient(180deg,#5ce0e7,#2d8fae)}.dash-side{display:grid;gap:12px}.mini-row{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:.72rem;color:#b7c7db}.mini-icon{width:29px;height:29px;border-radius:9px;display:grid;place-items:center;background:#28456b;color:#8fb5ff}.float-tag{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 15px;border:1px solid rgba(180,205,240,.2);border-radius:15px;background:rgba(15,34,57,.92);box-shadow:var(--shadow);font-size:.77rem;color:#dce9fa;backdrop-filter:blur(12px)}.float-tag i{color:var(--cyan);font-size:1.1rem}.tag-one{left:-12px;top:72px}.tag-two{right:-12px;bottom:64px}
+    /* Trust strip */
+    .trust{border-block:1px solid var(--line);background:rgba(255,255,255,.018);padding:23px 0}.trust-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}.trust-label{color:#7489a5;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.trust-items{display:flex;gap:34px;flex-wrap:wrap;color:#a8bad1;font:700 .9rem Manrope}.trust-items span{display:flex;align-items:center;gap:8px}.trust-items i{color:#6c9cff}
+    /* Products */
+    .products{background:linear-gradient(180deg,#081321,#0a1727)}.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.product-card{position:relative;overflow:hidden;min-height:270px;padding:30px;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(145deg,rgba(20,39,63,.92),rgba(12,27,45,.92));transition:.3s}.product-card:hover{transform:translateY(-6px);border-color:rgba(112,160,255,.48);box-shadow:0 22px 55px rgba(0,0,0,.25)}.product-card:after{content:"";position:absolute;width:190px;height:190px;right:-70px;top:-75px;border-radius:50%;background:var(--glow,rgba(89,140,255,.13));filter:blur(2px)}.product-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.product-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:var(--iconbg,#203e68);color:var(--icon,#9abaff);font-size:1.35rem}.product-type{color:#8196b1;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.product-card h3{font:800 1.45rem Manrope;margin:24px 0 9px;position:relative;z-index:1}.product-card p{color:#9eafc5;margin:0 0 22px;max-width:480px;position:relative;z-index:1}.product-link{display:inline-flex;align-items:center;gap:8px;color:#9bbaff;font-weight:700;font-size:.88rem;position:relative;z-index:1}.product-link:hover{gap:13px;color:white}.product-card:nth-child(2){--glow:rgba(55,211,190,.14);--iconbg:#163e43;--icon:#65dfc0}.product-card:nth-child(3){--glow:rgba(245,174,88,.13);--iconbg:#49351f;--icon:#ffc17a}.product-card:nth-child(4){--glow:rgba(172,125,255,.15);--iconbg:#342b55;--icon:#c0a5ff}.product-card:nth-child(5){--glow:rgba(255,120,120,.12);--iconbg:#4a2b36;--icon:#ff9ba5}.product-card:nth-child(5){grid-column:1/-1;min-height:220px}
+    /* Capabilities */
+    .capabilities{background:#f3f7fc;color:#10213a}.capabilities .section-head p{color:#63758d}.capabilities .eyebrow{color:#426bc0}.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cap-card{padding:28px;border:1px solid #e0e8f2;border-radius:19px;background:white;box-shadow:0 8px 28px rgba(19,47,82,.045);transition:.25s}.cap-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(19,47,82,.1)}.cap-icon{width:45px;height:45px;border-radius:13px;background:#edf3ff;color:#4778dc;display:grid;place-items:center;font-size:1.2rem}.cap-card h3{font:800 1.08rem Manrope;margin:20px 0 8px}.cap-card p{color:#6b7d94;font-size:.92rem;margin:0}
+    /* Approach */
+    .approach-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}.approach-copy h2{font:800 clamp(2rem,4vw,3.2rem)/1.12 Manrope;letter-spacing:-.05em;margin:16px 0}.approach-copy p{color:var(--muted);font-size:1.02rem}.approach-list{display:grid;gap:20px}.approach-item{display:flex;gap:17px;padding:21px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}.step{flex:0 0 39px;height:39px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#6e9cff,#3472d9);font:800 .85rem Manrope;color:white}.approach-item h3{font:700 1rem Manrope;margin:0 0 5px}.approach-item p{color:var(--muted);font-size:.88rem;margin:0}
+    /* CTA / Contact */
+    .contact-section{padding:90px 0 110px;background:radial-gradient(ellipse at 50% 0%,rgba(58,112,221,.18),transparent 55%),#0a1727}.contact-box{display:grid;grid-template-columns:1fr .85fr;gap:55px;padding:55px;border-radius:28px;border:1px solid rgba(167,198,239,.2);background:linear-gradient(135deg,rgba(24,47,77,.94),rgba(12,28,47,.96));box-shadow:var(--shadow)}.contact-box h2{font:800 clamp(2rem,4vw,3.1rem)/1.1 Manrope;letter-spacing:-.05em;margin:16px 0}.contact-box p{color:#a6b8cf}.contact-details{display:grid;gap:13px;margin-top:30px}.contact-details a,.contact-details div{display:flex;align-items:center;gap:12px;color:#dce8f7;font-size:.92rem}.contact-details i{width:35px;height:35px;border-radius:11px;background:rgba(111,157,255,.13);display:grid;place-items:center;color:#8db0ff}.contact-form{display:grid;gap:13px}.contact-form input,.contact-form textarea{width:100%;border:1px solid rgba(175,201,235,.18);border-radius:12px;background:rgba(3,13,25,.32);color:white;padding:14px 16px;outline:none}.contact-form input:focus,.contact-form textarea:focus{border-color:#6e9eff;box-shadow:0 0 0 3px rgba(91,140,255,.13)}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#8296b0}.contact-form textarea{min-height:118px;resize:vertical}.contact-form button{width:100%;margin-top:3px}.form-note{font-size:.76rem;color:#8296b0;margin:0}
+    footer{padding:30px 0;border-top:1px solid var(--line);background:#06101c}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;color:#8396af;font-size:.82rem}.footer-links{display:flex;gap:22px}.footer-links a:hover{color:white}.back-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:14px;background:#477ce6;color:white;display:grid;place-items:center;box-shadow:0 10px 25px #0005;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s;z-index:40}.back-top.show{opacity:1;pointer-events:auto;transform:none}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.hero-grid,.approach-grid,.contact-box{grid-template-columns:1fr}.hero{padding-top:140px}.hero-visual{min-height:430px;margin-top:5px}.dashboard{transform:none}.approach-grid{gap:35px}.contact-box{gap:28px}.cap-grid{grid-template-columns:repeat(2,1fr)}.nav-links{gap:18px}}
+    @media(max-width:680px){.container{width:min(100% - 32px,560px)}.section{padding:76px 0}.nav-wrap nav{height:72px}.menu-btn{display:grid;place-items:center}.nav-links{display:none;position:absolute;top:72px;left:16px;right:16px;padding:18px;border:1px solid var(--line);border-radius:18px;background:#0c1b2d;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:4px}.nav-links.open{display:flex}.nav-links a{padding:11px 12px}.nav-links .nav-cta{margin-top:8px}.hero{min-height:auto;padding:125px 0 65px}.hero h1{font-size:clamp(2.55rem,12vw,3.7rem)}.hero-copy>p{font-size:1rem}.hero-proof{margin-top:30px}.hero-visual{min-height:350px;margin:0 -7px}.orb{width:300px;height:300px}.dashboard{padding:12px;border-radius:18px}.dash-main{gap:8px}.dash-card{padding:12px}.dash-card strong{font-size:1.2rem}.chart{height:90px;gap:5px}.tag-one{left:-1px;top:25px}.tag-two{right:-1px;bottom:25px}.float-tag{font-size:.67rem;padding:9px 11px}.trust-inner{justify-content:center;text-align:center}.trust-items{justify-content:center;gap:17px 22px}.product-grid,.cap-grid{grid-template-columns:1fr}.product-card:nth-child(5){grid-column:auto}.product-card{min-height:245px;padding:25px}.section-head{margin-bottom:36px}.contact-box{padding:28px 20px;border-radius:22px}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav-wrap" id="siteNav">
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Mynam Soft Solutions home"><span class="brand-mark">M</span><span>mynam<span class="gradient-text">soft</span><small>SOFTWARE SOLUTIONS</small></span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><i class="bi bi-list"></i></button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a><a href="#products">Products</a><a href="#services">What we do</a><a href="#about">Our approach</a>
+          <a class="nav-cta" href="#contact">Let's talk <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Ideas into useful software</span>
+          <h1>Software that moves your <span class="gradient-text">business forward.</span></h1>
+          <p>We design and build practical digital products and custom applications that simplify everyday work, connect your operations and help your business grow.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Discuss your project <i class="bi bi-arrow-up-right"></i></a>
+            <a class="btn btn-outline" href="#products">Explore our products <i class="bi bi-grid"></i></a>
+          </div>
+          <div class="hero-proof"><div class="proof-avatars"><span>M</span><span>A</span><span>S</span></div><span>Purpose-built products. Practical technology. Human support.</span></div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Illustration of a business software dashboard">
+          <div class="orb"></div>
+          <div class="float-tag tag-one"><i class="bi bi-lightning-charge-fill"></i><span>Workflows, simplified</span></div>
+          <div class="dashboard">
+            <div class="dash-top"><span><span class="dash-dots"><i></i><i></i><i></i></span> &nbsp; Business overview</span><span class="dash-label">LIVE WORKSPACE</span></div>
+            <div class="dash-main">
+              <div>
+                <div class="dash-card"><span class="dash-label">Business performance</span><strong>One clear view.</strong><small>Bring your daily operations together.</small><div class="chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+                <div class="dash-card" style="margin-top:12px"><span class="dash-label">Built for your workflow</span><div class="mini-row"><span class="mini-icon"><i class="bi bi-check2"></i></span> Less repetitive work</div><div class="mini-row"><span class="mini-icon"><i class="bi bi-bar-chart"></i></span> Better business visibility</div></div>
+              </div>
+              <div class="dash-side">
+                <div class="dash-card"><span class="dash-label">Connected tools</span><strong>All in sync</strong><span class="trend"><i class="bi bi-arrow-up-right"></i> Connected workflows</span></div>
+                <div class="dash-card"><span class="dash-label">Your business</span><div class="mini-row"><span class="mini-icon"><i class="bi bi-receipt"></i></span> Billing</div><div class="mini-row"><span class="mini-icon"><i class="bi bi-truck"></i></span> Operations</div><div class="mini-row"><span class="mini-icon"><i class="bi bi-people"></i></span> Customers</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-tag tag-two"><i class="bi bi-shield-check"></i><span>Designed around your needs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="container trust-inner"><span class="trust-label">Technology for real-world work</span><div class="trust-items"><span><i class="bi bi-code-slash"></i> Custom software</span><span><i class="bi bi-window-stack"></i> Web applications</span><span><i class="bi bi-diagram-3"></i> Business automation</span><span><i class="bi bi-graph-up-arrow"></i> Data solutions</span></div></div></div>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Our products</span><h2>Tools made for the <span class="gradient-text">way you work.</span></h2><p>Explore our growing range of business applications, designed to solve specific operational challenges.</p></div>
+        <div class="product-grid">
+          <article class="product-card reveal"><div class="product-top"><span class="product-icon"><i class="bi bi-receipt-cutoff"></i></span><span class="product-type">Billing · Inventory</span></div><h3>Amber Invoice</h3><p>Streamline billing, sales and stock management for restaurants, shops and growing small businesses.</p><a class="product-link" href="#contact" data-product="Amber Invoice">Enquire about Amber Invoice <i class="bi bi-arrow-right"></i></a></article>
+          <article class="product-card reveal"><div class="product-top"><span class="product-icon"><i class="bi bi-signpost-split"></i></span><span class="product-type">Travel · Fleet operations</span></div><h3>Safarix</h3><p>Manage vehicles, drivers, bookings, maintenance, trip expenses and travel operations in one place.</p><a class="product-link" href="#contact" data-product="Safarix">Enquire about Safarix <i class="bi bi-arrow-right"></i></a></article>
+          <article class="product-card reveal"><div class="product-top"><span class="product-icon"><i class="bi bi-gem"></i></span><span class="product-type">Pledge shop management</span></div><h3>SwarnaSuraksha</h3><p>Organise pledge records, payments, interest tracking and customer transactions with greater clarity.</p><a class="product-link" href="#contact" data-product="SwarnaSuraksha">Enquire about SwarnaSuraksha <i class="bi bi-arrow-right"></i></a></article>
+          <article class="product-card reveal"><div class="product-top"><span class="product-icon"><i class="bi bi-shop-window"></i></span><span class="product-type">B2B · Business tools</span></div><h3>Trade Easy</h3><p>A business-focused tool to help create and manage promotional posters and trade communication.</p><a class="product-link" href="#contact" data-product="Trade Easy">Enquire about Trade Easy <i class="bi bi-arrow-right"></i></a></article>
+          <article class="product-card reveal"><div class="product-top"><span class="product-icon"><i class="bi bi-car-front"></i></span><span class="product-type">Automotive · Service management</span></div><h3>Update Cars</h3><p>Support vehicle service-centre operations with job cards, service workflows, billing and customer records.</p><a class="product-link" href="#contact" data-product="Update Cars">Enquire about Update Cars <i class="bi bi-arrow-right"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section capabilities" id="services">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">What we do</span><h2>From a business challenge to a <span style="color:#4778dc">working solution.</span></h2><p>Whether you need a ready-to-use product or software tailored to your process, we focus on useful outcomes and maintainable technology.</p></div>
+        <div class="cap-grid">
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-window"></i></span><h3>Custom web applications</h3><p>Purpose-built applications that match your business rules, users and day-to-day workflows.</p></article>
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-arrow-left-right"></i></span><h3>Data integration & ETL</h3><p>Connect data sources, automate data movement and make information easier to use.</p></article>
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-phone"></i></span><h3>Responsive & PWA solutions</h3><p>Build web experiences that work smoothly across desktop, tablet and mobile devices.</p></article>
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-robot"></i></span><h3>Business automation</h3><p>Reduce manual steps with structured workflows, notifications and connected processes.</p></article>
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-database"></i></span><h3>Dashboards & reporting</h3><p>Turn operational data into clear views that help teams understand what is happening.</p></article>
+          <article class="cap-card reveal"><span class="cap-icon"><i class="bi bi-cloud-check"></i></span><h3>Deployment & support</h3><p>Get help preparing, deploying and improving your application as your needs evolve.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container approach-grid">
+        <div class="approach-copy reveal"><span class="eyebrow">Our approach</span><h2>Good software starts with <span class="gradient-text">understanding your work.</span></h2><p>We believe technology should make business simpler, not add another layer of complexity. We start by understanding the process, then build with clarity, usability and future growth in mind.</p><a class="btn btn-primary" href="#contact" style="margin-top:16px">Tell us what you need <i class="bi bi-arrow-up-right"></i></a></div>
+        <div class="approach-list">
+          <article class="approach-item reveal"><span class="step">01</span><div><h3>Understand the problem</h3><p>We discuss your current process, challenges, users and desired outcome.</p></div></article>
+          <article class="approach-item reveal"><span class="step">02</span><div><h3>Plan the right solution</h3><p>We shape the features and workflow around what your business actually needs.</p></div></article>
+          <article class="approach-item reveal"><span class="step">03</span><div><h3>Build, test and refine</h3><p>We develop the application and improve it through practical feedback.</p></div></article>
+          <article class="approach-item reveal"><span class="step">04</span><div><h3>Launch and keep improving</h3><p>We help you move forward with deployment and ongoing enhancements.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div><span class="eyebrow">Start a conversation</span><h2>Have an idea? Let's <span class="gradient-text">build it.</span></h2><p>Tell us what you are trying to improve. We will get back to you to discuss the next step.</p>
+            <div class="contact-details">
+              <a href="mailto:contact_us@mynamsoft.com"><i class="bi bi-envelope"></i> contact_us@mynamsoft.com</a>
+              <a href="tel:+919994612323"><i class="bi bi-telephone"></i> +91 99946 12323</a>
+              <div><i class="bi bi-geo-alt"></i> Thuraiyur, Tamil Nadu, India</div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input id="name" name="name" placeholder="Your name" autocomplete="name" required>
+            <input id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+            <input id="company" name="company" placeholder="Company (optional)" autocomplete="organization">
+            <textarea id="message" name="message" placeholder="Tell us briefly about your requirement..." required></textarea>
+            <button class="btn btn-primary" type="submit">Send enquiry on WhatsApp <i class="bi bi-whatsapp"></i></button>
+            <p class="form-note">Your message will open in WhatsApp so you can review it before sending.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">M</span><span>mynam<span class="gradient-text">soft</span><small>SOFTWARE SOLUTIONS</small></span></a><span>© <span id="year"></span> Mynam Soft Solutions. All rights reserved.</span><div class="footer-links"><a href="#products">Products</a><a href="#services">Services</a><a href="#contact">Contact</a></div></div></footer>
+  <a class="back-top" href="#home" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+  <script>
+    // Update the WhatsApp number here if your business contact changes.
+    const WHATSAPP_NUMBER = "919994612323";
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const nav = document.getElementById("siteNav");
+    const backTop = document.getElementById("backTop");
+    window.addEventListener("scroll", () => {
+      nav.classList.toggle("scrolled", window.scrollY > 20);
+      backTop.classList.toggle("show", window.scrollY > 500);
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.innerHTML = open ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>';
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.innerHTML = '<i class="bi bi-list"></i>';
+    }));
+
+    // Product enquiry links pre-fill the contact message.
+    document.querySelectorAll("[data-product]").forEach(link => {
+      link.addEventListener("click", () => {
+        const field = document.getElementById("message");
+        field.value = "I would like to know more about " + link.dataset.product + ".";
+      });
+    });
+
+    // The form opens WhatsApp with the enquiry details; it does not silently claim to send.
+    document.getElementById("contactForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const company = document.getElementById("company").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const text = [
+        "Hello Mynam Soft Solutions,",
+        "",
+        "Name: " + name,
+        "Email: " + email,
+        company ? "Company: " + company : "",
+        "Requirement: " + message
+      ].filter(Boolean).join("\n");
+      window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank", "noopener,noreferrer");
+    });
+
+    // Lightweight reveal-on-scroll animation.
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
